@@ -1,0 +1,19 @@
+.card {
+    text-align: center;
+    color: black;
+    background-color: white;
+    width: 65vw;
+    margin: auto;
+    border-radius: 0.5rem;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    padding-left: 1rem;
+    padding-right: 1rem;
+    padding-top: 0.7rem;
+    padding-bottom: 0.7rem;
+}
+
+.card > ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}

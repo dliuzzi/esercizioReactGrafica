@@ -1,0 +1,10 @@
+@import url("https://site-assets.fontawesome.com/releases/v7.0.0/css/all.css");
+
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background-color: #3f3f3f;
+}

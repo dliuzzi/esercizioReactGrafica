@@ -1,0 +1,39 @@
+.container {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.container div {
+    display: flex;
+    flex-direction: column;
+}
+
+.left {
+    text-align: left;
+}
+
+.left h3 {
+    margin-top: 0.3rem;
+    margin-bottom: 0.3rem;
+}
+
+.right {
+    text-align: right;
+}
+
+.right button {
+  font: inherit;
+  cursor: pointer;
+  background-color: #8a2b06;
+  border: 1px solid #8a2b06;
+  color: white;
+  padding: 0.25rem 2rem;
+  border-radius: 1rem;
+  font-weight: bold;
+}
+
+.price {
+    color: #ad5502;
+}

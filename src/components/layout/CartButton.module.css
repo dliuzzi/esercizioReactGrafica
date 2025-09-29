@@ -1,0 +1,27 @@
+.button {
+    background-color: #4d1601;
+    border: none;
+    color: white;
+    border-radius: 1.5rem;
+    padding-left: 3rem;
+    padding-right: 3rem;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    cursor: pointer;
+}
+
+.badge {
+  background-color: #b94517;
+  padding: 0.25rem 1rem;
+  border-radius: 1.5rem;
+  margin-left: 1rem;
+  font-weight: bold;
+  height: 1.5rem;
+  display: flex;
+  align-items: center;
+}
+
+.icon {
+    padding-right: 0.5rem;
+}
