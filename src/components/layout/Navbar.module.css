@@ -19,6 +19,12 @@ a {
     text-decoration: none;
     padding-left: 0.5rem;
     padding-right: 0.5rem;
+    cursor: pointer;
+}
+
+.user {
+    padding-left: 0.5rem;
+    padding-right: 0.5rem;
 }
 
 .active {

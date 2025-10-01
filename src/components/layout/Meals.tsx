@@ -1,3 +1,5 @@
+import { useContext } from 'react';
+import { ThemeContext } from '../contexts/ThemeContext';
 import MealItem from './MealItem';
 import style from './Meals.module.css'
 
@@ -29,6 +31,8 @@ const MEALS = [
 ];
 
 export default function Meals() {
+  const { theme } = useContext(ThemeContext);
+  
   const mealsList = MEALS.map((meal) => (
     <MealItem
       key={meal.id}
@@ -40,7 +44,7 @@ export default function Meals() {
   ));
   
   return (
-    <div className={style.card}>
+    <div className={`${style.card} ${style[theme]}`}>
       <ul>{mealsList}</ul>
     </div>
   )

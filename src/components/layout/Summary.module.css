@@ -11,3 +11,13 @@
     padding-bottom: 1rem;
     margin-bottom: 2rem;
 }
+
+.dark {
+  background-color: #3f3f3f;
+  color: white;
+}
+
+.light {
+  background-color: white;
+  color: black;
+}

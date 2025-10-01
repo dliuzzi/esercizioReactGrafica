@@ -1,8 +1,11 @@
+import { useContext } from 'react';
+import { ThemeContext } from '../contexts/ThemeContext';
 import style from './Summary.module.css'
 
 export default function Summary() {
+  const { theme } = useContext(ThemeContext);
   return (
-    <div className={style.card}>
+    <div className={`${style.card} ${style[theme]}`}>
       <h1>Delicious Food, Delivered To You</h1>
       <p>
         Choose your favorite meal from our broad selection of available meals
